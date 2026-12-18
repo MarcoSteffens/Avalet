@@ -4,7 +4,7 @@ Avalet ist ein Module für das MUD [Avalon](https://avalon.mud.de/) und den Mud-
 
 Aktuelle Version: [v1.6 vom 22.08.2025](https://github.com/MarcoSteffens/Avalet/raw/refs/heads/master/Avalet.mpackage)
 
-Achtung: Bei Anzeigeproblemen mit der 64-bit-Version bitte auf die [32-bit-Version](https://www.mudlet.org/de/herunterladen/) von Mudlet zurückgreifen. 
+Achtung: Mit der aktuellen 64-bit-Version von Mudlet scheint Avalet zu funktionieren. Ich musste lediglich die Schriftart und die Schriftgröße in den Mudlet-Einstellungen ändern. (Ich verwende Bitstream Vera Sans Mono, Schriftgröße ist abhängig vom Display.) 
 
 ![aktueller Screenshot](latest_screenshot.png)
 
